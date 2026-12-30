@@ -1,0 +1,5 @@
+review,intended,prediction,model_probability,matches_intent
+The headphones are excellent and the battery lasts all day.,Positive,Positive,0.6365,True
+The phone stopped working and the sound quality is terrible.,Negative,Positive,0.7207,False
+I love this durable charger; it works perfectly.,Positive,Positive,0.9843,True
+Poor quality and a complete waste of money.,Negative,Negative,0.9693,True

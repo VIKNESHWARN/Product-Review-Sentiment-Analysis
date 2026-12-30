@@ -1,0 +1,26 @@
+PRODUCT REVIEW SENTIMENT ANALYSIS
+Raw reviews: 1000
+Clean unique reviews: 983
+Train / test: 786 / 197
+Accuracy: 82.74%
+Positive-class F1: 0.8350
+Macro F1: 0.8271
+Training-only mean CV F1: 0.8009
+Selected logistic regression C: 10.0
+
+Held-out classification report:
+              precision    recall  f1-score   support
+
+    Negative     0.8652    0.7778    0.8191        99
+    Positive     0.7963    0.8776    0.8350        98
+
+    accuracy                         0.8274       197
+   macro avg     0.8307    0.8277    0.8271       197
+weighted avg     0.8309    0.8274    0.8270       197
+
+New review predictions (model probabilities are not calibrated confidence):
+                                                      review intended prediction  model_probability  matches_intent
+ The headphones are excellent and the battery lasts all day. Positive   Positive           0.636459            True
+The phone stopped working and the sound quality is terrible. Negative   Positive           0.720736           False
+            I love this durable charger; it works perfectly. Positive   Positive           0.984349            True
+                 Poor quality and a complete waste of money. Negative   Negative           0.969313            True
